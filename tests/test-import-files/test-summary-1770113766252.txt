@@ -1,0 +1,27 @@
+================================================================================
+TEST SUMMARY - C108 IMPORT TESTS
+================================================================================
+Test Date: 03/02/2026 11:16:06 AM
+Total Tests: 3
+Files Created: 0
+Files Location: C:\Users\AbderrahmenAbidi\OneDrive - Regnology Germany GmbH\Bureau\adj\tests\test-import-files
+
+TEST RESULTS:
+----------------------------------------
+Replace return: FAILED
+  File: undefined
+  Scale: undefined
+  Error: File creation failed
+
+Add to values: FAILED
+  File: undefined
+  Scale: undefined
+  Error: File creation failed
+
+Overwrite values: FAILED
+  File: undefined
+  Scale: undefined
+  Error: File creation failed
+
+GENERATED FILES:
+----------------------------------------

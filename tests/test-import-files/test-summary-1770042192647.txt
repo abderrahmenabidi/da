@@ -1,0 +1,10 @@
+C108 Import Test Results
+========================================
+Test date: 02/02/2026 3:23:12 PM
+
+Results:
+Replace return: FAILED (Scale: NO)
+Add to values: FAILED (Scale: NO)
+Overwrite values: FAILED (Scale: NO)
+
+Files created:

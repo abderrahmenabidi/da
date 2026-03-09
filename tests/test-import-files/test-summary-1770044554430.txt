@@ -1,0 +1,14 @@
+C108 Import Test Results
+========================================
+Test date: 02/02/2026 4:02:34 PM
+Scale option: SCALED (selected)
+
+Results:
+Replace return: FAILED | File: C108-replace-return-test-1770044377233.xlsx | Scale: YES
+Add to values: FAILED | File: C108-add-to-values-test-1770044387947.xlsx | Scale: YES
+Overwrite values: FAILED | File: C108-overwrite-values-test-1770044550026.xlsx | Scale: YES
+
+Files created:
+  C108-replace-return-test-1770044377233.xlsx
+  C108-add-to-values-test-1770044387947.xlsx
+  C108-overwrite-values-test-1770044550026.xlsx
